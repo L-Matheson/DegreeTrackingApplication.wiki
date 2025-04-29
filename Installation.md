@@ -48,11 +48,7 @@ This will copy the repo into the selected location. Once done, a folder titled D
 
 ### 1. `npm install`
 
-This command looks inside the package.json file and downloads all packages this file specifies. 
-`npm install` needs to be ran twice. Inside the terminal, run `npm install` inside the main folder, (Inside of YourPathHere\DegreeTrackingApplication). Warnings will be printed, but this is normal. (This is to be fixed) Once installed, there will be some vulnerabilities that will be displayed, but this is alright. If there are more than fifty, then run `npm audit fix --force`.
-
-After this install, `cd` into the frontend folder and run `npm install` again. (The path should be YourPathHere\DegreeTrackingApplication\frontend) 
-after install if there are more than fifty vulnerabilities, run `npm audit fix --force`
+This command looks inside the package.json file and downloads all packages this file specifies. To do this, `cd` into the frontend folder and run `npm install` inside the terminal. (The path should be YourPathHere\DegreeTrackingApplication\frontend) This will download and node modules needed to began working in the project
 
 ### 2. `pip install -r requirements.txt`
 
